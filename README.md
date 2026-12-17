@@ -6,3 +6,11 @@ Turning messy data model with 20 tables to snowflake schema of ... tables. Chang
 
 2. Sales data analysis
 Analyze the overall sales status over two years. Detect any anomalies in the sales and give recommendations.
+
+### For future analysis
+- Expand the data size to at least 1000 rows in sales for reliable analysis
+- Collect data on other aspects such as delivery time in relation to sales, customers' ratings and feedbacks, etc
+- Clean and transform data to complete the dataset (eg: inventory data missing for 2026)
+
+### Special thanks
+This project was done and extended from @datawithbaraa "Power BI Data Modeling Project"
