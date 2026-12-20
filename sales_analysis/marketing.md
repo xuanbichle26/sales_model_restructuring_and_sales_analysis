@@ -1,7 +1,7 @@
 # Marketing
 Marketing performance of some campaigns
 
-<img width="1457" height="690" alt="image" src="https://github.com/user-attachments/assets/e8b4fa8c-42b3-461e-a821-d133fa8f6370" />
+<img width="1458" height="820" alt="image" src="https://github.com/user-attachments/assets/ad1a6537-8f94-4e4b-8474-be2212b5a135" />
 
 ## Insights
 Spring Launch in 2026 has lower sales compared to Spring Launch in 2025 despite having higher impression and clicks than in 2025
